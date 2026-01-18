@@ -1,0 +1,1266 @@
+2026-01-18 13:40:56,843 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:40:56,844 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:41:00,659 - 127.0.0.1 - - [18/Jan/2026 13:41:00] "GET / HTTP/1.1" 200 -
+2026-01-18 13:41:00,671 - 127.0.0.1 - - [18/Jan/2026 13:41:00] "GET / HTTP/1.1" 200 -
+2026-01-18 13:41:01,434 - 127.0.0.1 - - [18/Jan/2026 13:41:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-18 13:41:01,436 - 127.0.0.1 - - [18/Jan/2026 13:41:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-18 13:41:22,418 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\data_for_.py", line 63, in login
+    timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+                ^^^^^^^^^^^^
+AttributeError: module 'datetime' has no attribute 'now'
+2026-01-18 13:41:22,437 - 127.0.0.1 - - [18/Jan/2026 13:41:22] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 13:41:28,461 - 127.0.0.1 - - [18/Jan/2026 13:41:28] "GET /logs HTTP/1.1" 200 -
+2026-01-18 13:43:42,992 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:43:42,992 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:43:46,168 - 127.0.0.1 - - [18/Jan/2026 13:43:46] "GET / HTTP/1.1" 200 -
+2026-01-18 13:43:49,071 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\data_for_.py", line 65, in login
+    timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+                ^^^^^^^^^^^^
+AttributeError: module 'datetime' has no attribute 'now'
+2026-01-18 13:43:49,072 - 127.0.0.1 - - [18/Jan/2026 13:43:49] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 13:44:44,420 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:44:44,420 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:44:45,364 - 127.0.0.1 - - [18/Jan/2026 13:44:45] "GET / HTTP/1.1" 200 -
+2026-01-18 13:44:47,716 - LOGIN ATTEMPT - IP: 127.0.0.1, Username: f, Password: f, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 13:44:47
+2026-01-18 13:44:47,716 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 920, in full_dispatch_request
+    return self.finalize_request(rv)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 939, in finalize_request
+    response = self.make_response(rv)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1212, in make_response
+    raise TypeError(
+TypeError: The view function for 'login' did not return a valid response. The function either returned None or ended without a return statement.
+2026-01-18 13:44:47,717 - 127.0.0.1 - - [18/Jan/2026 13:44:47] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 13:46:40,949 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:46:40,949 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:46:42,272 - 192.168.1.14 - - [18/Jan/2026 13:46:42] "GET / HTTP/1.1" 200 -
+2026-01-18 13:46:42,784 - 192.168.1.14 - - [18/Jan/2026 13:46:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-18 13:46:45,129 - LOGIN ATTEMPT - IP: 192.168.1.14, Username: c, Password: c, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 13:46:45
+2026-01-18 13:46:45,129 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 920, in full_dispatch_request
+    return self.finalize_request(rv)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 939, in finalize_request
+    response = self.make_response(rv)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1212, in make_response
+    raise TypeError(
+TypeError: The view function for 'login' did not return a valid response. The function either returned None or ended without a return statement.
+2026-01-18 13:46:45,130 - 192.168.1.14 - - [18/Jan/2026 13:46:45] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 13:48:45,810 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:48:45,810 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:48:46,774 - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 182, in index
+    return render_template(HTML_TEMPLATE)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма входа</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .login-container {
+            width: 100%;
+            max-width: 400px;
+            animation: fadeIn 0.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .login-box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+        .login-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .login-header i {
+            font-size: 50px;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        .login-header h2 {
+            color: #333;
+            font-weight: 600;
+        }
+        .input-group {
+            margin-bottom: 25px;
+        }
+        .input-group label {
+            display: flex;
+            align-items: center;
+            color: #555;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e1e5ee;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        .input-group input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+        .login-btn {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .login-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+        .login-btn:active {
+            transform: translateY(0);
+        }
+        .login-footer {
+            margin-top: 25px;
+            text-align: center;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            color: #777;
+            font-size: 14px;
+        }
+        @media (max-width: 480px) {
+            .login-box { padding: 25px; }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <i class="fas fa-user-circle"></i>
+                <h2>Вход в систему</h2>
+            </div>
+            
+            <form id="loginForm" method="POST" action="/login">
+                <div class="input-group">
+                    <label for="usrname">
+                        <i class="fas fa-user"></i> Логин
+                    </label>
+                    <input type="text" id="usrname" name="usrname" required 
+                           placeholder="Введите вашу почту">
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">
+                        <i class="fas fa-lock"></i> Пароль
+                    </label>
+                    <input type="password" id="password" name="password" required 
+                           placeholder="Введите ваш пароль">
+                </div>
+                
+                <button type="submit" class="login-btn">
+                    <i class="fas fa-sign-in-alt"></i> Войти
+                </button>
+            </form>
+            
+            <div class="login-footer">
+                <p><i class="fas fa-info-circle"></i> Security PowerBee</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+2026-01-18 13:48:46,814 - 127.0.0.1 - - [18/Jan/2026 13:48:46] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-01-18 13:50:21,141 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:50:21,142 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:50:22,163 - 127.0.0.1 - - [18/Jan/2026 13:50:22] "GET / HTTP/1.1" 200 -
+2026-01-18 13:50:25,100 - LOGIN ATTEMPT - IP: 127.0.0.1, Username: c, Password: c, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 13:50:25
+2026-01-18 13:50:25,100 - 127.0.0.1 - - [18/Jan/2026 13:50:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 13:50:25,103 - 127.0.0.1 - - [18/Jan/2026 13:50:25] "GET / HTTP/1.1" 200 -
+2026-01-18 13:52:22,480 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:52:22,480 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:52:23,904 - 127.0.0.1 - - [18/Jan/2026 13:52:23] "GET / HTTP/1.1" 200 -
+2026-01-18 13:52:27,215 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.IntegrityError: NOT NULL constraint failed: info.hash
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 45, in login
+    session.commit()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) NOT NULL constraint failed: info.hash
+[SQL: INSERT INTO info (username) VALUES (?)]
+[parameters: ('c',)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-01-18 13:52:27,351 - 127.0.0.1 - - [18/Jan/2026 13:52:27] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 13:58:49,030 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:58:49,030 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:58:50,001 - 127.0.0.1 - - [18/Jan/2026 13:58:50] "GET / HTTP/1.1" 200 -
+2026-01-18 13:58:52,254 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: table info has no column named password
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 47, in login
+    session.commit()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table info has no column named password
+[SQL: INSERT INTO info (username, password) VALUES (?, ?)]
+[parameters: ('c', 'c')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-18 13:58:52,266 - 127.0.0.1 - - [18/Jan/2026 13:58:52] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 13:59:52,416 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 13:59:52,416 - [33mPress CTRL+C to quit[0m
+2026-01-18 13:59:53,210 - 127.0.0.1 - - [18/Jan/2026 13:59:53] "GET / HTTP/1.1" 200 -
+2026-01-18 14:00:04,878 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such table: info
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 47, in login
+    session.commit()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: info
+[SQL: INSERT INTO info (username, password) VALUES (?, ?)]
+[parameters: ('login', 'pwn')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-18 14:00:04,884 - 127.0.0.1 - - [18/Jan/2026 14:00:04] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 14:06:03,501 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 14:06:03,501 - [33mPress CTRL+C to quit[0m
+2026-01-18 14:07:02,795 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 14:07:02,795 - [33mPress CTRL+C to quit[0m
+2026-01-18 14:07:04,142 - 127.0.0.1 - - [18/Jan/2026 14:07:04] "GET / HTTP/1.1" 200 -, Username: fuck , Password: you, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 14:07:09
+2026-01-18 14:07:04,187 - 127.0.0.1 - - [18/Jan/2026 14:07:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-18 14:07:09,229 - LOGIN ATTEMPT - IP: 127.0.0.1
+2026-01-18 14:07:09,229 - 127.0.0.1 - - [18/Jan/2026 14:07:09] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 14:07:09,231 - 127.0.0.1 - - [18/Jan/2026 14:07:09] "GET / HTTP/1.1" 200 -
+2026-01-18 14:25:41,765 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 14:25:41,765 - [33mPress CTRL+C to quit[0m
+2026-01-18 14:25:42,591 - 127.0.0.1 - - [18/Jan/2026 14:25:42] "GET / HTTP/1.1" 200 -
+2026-01-18 14:26:00,798 - LOGIN ATTEMPT - IP: 127.0.0.1, Username: aperedelsky@powbee.ru, Password: ale_x324, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 14:26:00
+2026-01-18 14:26:00,801 - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-18 14:26:01,206 - 127.0.0.1 - - [18/Jan/2026 14:26:01] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 14:26:01,209 - 127.0.0.1 - - [18/Jan/2026 14:26:01] "GET / HTTP/1.1" 200 -
+2026-01-18 14:27:34,613 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 14:27:34,613 - [33mPress CTRL+C to quit[0m
+2026-01-18 14:27:42,591 - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-18 14:27:42,994 - LOGIN ATTEMPT - IP: 127.0.0.1, Username: fuckit, Password: dammit, Hashed_Username: $2b$12$xP7D5Ha6w71xf0Wt1vHNfuGh4Psw7ly1a8V2pW7kWWk.naQTJ1RaK, Hashed_Password: $2b$12$x/.TwJM.MBw1IC0EXiu9K.Pm7xX974xq5fu9sk1Wb6xwmQO07fDtO, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 14:27:42
+2026-01-18 14:27:42,995 - 127.0.0.1 - - [18/Jan/2026 14:27:42] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 14:27:42,999 - 127.0.0.1 - - [18/Jan/2026 14:27:42] "GET / HTTP/1.1" 200 -
+2026-01-18 15:53:40,211 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 15:53:40,211 - [33mPress CTRL+C to quit[0m
+2026-01-18 15:53:43,076 - 127.0.0.1 - - [18/Jan/2026 15:53:43] "GET / HTTP/1.1" 200 -
+2026-01-18 15:53:43,121 - 127.0.0.1 - - [18/Jan/2026 15:53:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-18 15:53:50,084 - 127.0.0.1 - - [18/Jan/2026 15:53:50] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-01-18 15:54:33,596 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 15:54:33,596 - [33mPress CTRL+C to quit[0m
+2026-01-18 15:54:34,361 - 192.168.1.14 - - [18/Jan/2026 15:54:34] "GET / HTTP/1.1" 200 -
+2026-01-18 15:54:34,404 - 192.168.1.14 - - [18/Jan/2026 15:54:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-18 15:54:37,690 - 192.168.1.14 - - [18/Jan/2026 15:54:37] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-01-18 15:54:59,924 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 15:54:59,924 - [33mPress CTRL+C to quit[0m
+2026-01-18 15:55:00,769 - 127.0.0.1 - - [18/Jan/2026 15:55:00] "GET / HTTP/1.1" 200 -
+2026-01-18 15:55:03,887 - 127.0.0.1 - - [18/Jan/2026 15:55:03] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 15:55:03,894 - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-18 15:55:04,298 - LOGIN ATTEMPT - IP: 127.0.0.1, Username: , Password: , Hashed_Username: $2b$12$ft4mB0sYg88.Td.YT7VPkeEY.hxrrqKpu0MIZmceyNW56FND/hw1e, Hashed_Password: $2b$12$S/KyB/2trovPWBRKWlsRD.6bGwelERs6wBlCpPDa2iXbta1Ic4YGi, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 15:55:03
+2026-01-18 15:55:04,299 - 127.0.0.1 - - [18/Jan/2026 15:55:04] "[32mGET /login HTTP/1.1[0m" 302 -
+2026-01-18 15:55:04,302 - 127.0.0.1 - - [18/Jan/2026 15:55:04] "GET / HTTP/1.1" 200 -
+2026-01-18 15:55:29,295 - 127.0.0.1 - - [18/Jan/2026 15:55:29] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 15:55:29,685 - LOGIN ATTEMPT - IP: 127.0.0.1, Username: , Password: , Hashed_Username: $2b$12$VlJPfSr2Bzp.dB/RC9Ou6.rn3Tnq7HzRLY0YYHTrxZRUaIN8hW90C, Hashed_Password: $2b$12$q18eovtOoGbVKCfO95XyVeZugKF6arhtmQzRhdeae14XmxcVhV.Xm, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 15:55:29
+2026-01-18 15:55:29,686 - 127.0.0.1 - - [18/Jan/2026 15:55:29] "[32mGET /login HTTP/1.1[0m" 302 -
+2026-01-18 15:55:29,690 - 127.0.0.1 - - [18/Jan/2026 15:55:29] "GET / HTTP/1.1" 200 -
+2026-01-18 15:56:22,317 - 127.0.0.1 - - [18/Jan/2026 15:56:22] "GET /logs HTTP/1.1" 200 -
+2026-01-18 15:57:47,335 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 15:57:47,335 - [33mPress CTRL+C to quit[0m
+2026-01-18 15:57:48,362 - 127.0.0.1 - - [18/Jan/2026 15:57:48] "GET / HTTP/1.1" 200 -
+2026-01-18 15:57:58,089 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 49, in login
+    new_user = User(username=username, password=password)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 4, in __init__
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 571, in _initialize_instance
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 569, in _initialize_instance
+    manager.original_init(*mixed[1:], **kwargs)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 2175, in _declarative_constructor
+    raise TypeError(
+TypeError: 'username' is an invalid keyword argument for User
+2026-01-18 15:57:58,135 - 127.0.0.1 - - [18/Jan/2026 15:57:58] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 15:58:24,285 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 15:58:24,285 - [33mPress CTRL+C to quit[0m
+2026-01-18 15:58:25,037 - 127.0.0.1 - - [18/Jan/2026 15:58:25] "GET / HTTP/1.1" 200 -
+2026-01-18 15:58:28,373 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 49, in login
+    new_user = User(username=username, password=password)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 4, in __init__
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 571, in _initialize_instance
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 569, in _initialize_instance
+    manager.original_init(*mixed[1:], **kwargs)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 2175, in _declarative_constructor
+    raise TypeError(
+TypeError: 'username' is an invalid keyword argument for User
+2026-01-18 15:58:28,375 - 127.0.0.1 - - [18/Jan/2026 15:58:28] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 15:59:34,933 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 15:59:34,933 - [33mPress CTRL+C to quit[0m
+2026-01-18 15:59:35,608 - 127.0.0.1 - - [18/Jan/2026 15:59:35] "GET / HTTP/1.1" 200 -
+2026-01-18 15:59:41,035 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 49, in login
+    new_user = User(username=usrname, password=pwd)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 4, in __init__
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 571, in _initialize_instance
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 569, in _initialize_instance
+    manager.original_init(*mixed[1:], **kwargs)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 2175, in _declarative_constructor
+    raise TypeError(
+TypeError: 'username' is an invalid keyword argument for User
+2026-01-18 15:59:41,038 - 127.0.0.1 - - [18/Jan/2026 15:59:41] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 16:00:05,475 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 16:00:05,475 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:00:06,152 - 127.0.0.1 - - [18/Jan/2026 16:00:06] "GET / HTTP/1.1" 200 -
+2026-01-18 16:00:08,969 - 127.0.0.1 - - [18/Jan/2026 16:00:08] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 16:00:08,976 - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-18 16:00:09,382 - LOGIN ATTEMPT - IP: 127.0.0.1, Username: , Password: , Hashed_Username: $2b$12$vKBlA44cPZ0imWRcGiWdmucmEQfk1PAvxDPZB6jc3N3X09FO1/4mS, Hashed_Password: $2b$12$6JALW6i6tSt/x5HQ2uHv2e3ON/bzLjIfg7VjNtwkU16jS6qI9B96q, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 16:00:08
+2026-01-18 16:00:09,382 - 127.0.0.1 - - [18/Jan/2026 16:00:09] "[32mGET /login HTTP/1.1[0m" 302 -
+2026-01-18 16:00:09,385 - 127.0.0.1 - - [18/Jan/2026 16:00:09] "GET / HTTP/1.1" 200 -
+2026-01-18 16:02:24,740 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 16:02:24,741 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:02:25,574 - 127.0.0.1 - - [18/Jan/2026 16:02:25] "GET / HTTP/1.1" 200 -
+2026-01-18 16:02:27,845 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: table info has no column named username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 51, in login
+    session.commit()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table info has no column named username
+[SQL: INSERT INTO info (username, password) VALUES (?, ?)]
+[parameters: ('ff', 'ff')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-18 16:02:27,852 - 127.0.0.1 - - [18/Jan/2026 16:02:27] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 16:05:34,090 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 16:05:34,090 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:05:34,886 - 127.0.0.1 - - [18/Jan/2026 16:05:34] "GET / HTTP/1.1" 200 -
+2026-01-18 16:05:39,991 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: table info has no column named username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 52, in login
+    session.commit()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table info has no column named username
+[SQL: INSERT INTO info (username, password, hash) VALUES (?, ?, ?)]
+[parameters: ('fuck', 'it', None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-18 16:05:40,005 - 127.0.0.1 - - [18/Jan/2026 16:05:40] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 16:07:42,094 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 16:07:42,094 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:07:43,082 - 127.0.0.1 - - [18/Jan/2026 16:07:43] "GET / HTTP/1.1" 200 -
+2026-01-18 16:07:53,788 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: table info has no column named username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 52, in login
+    session.commit()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table info has no column named username
+[SQL: INSERT INTO info (username, password, hash) VALUES (?, ?, ?)]
+[parameters: ('bem', 'mellstroy', None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-18 16:07:53,794 - 127.0.0.1 - - [18/Jan/2026 16:07:53] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 16:10:23,008 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 16:10:23,008 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:11:03,342 - 192.168.1.14 - - [18/Jan/2026 16:11:03] "GET / HTTP/1.1" 200 -
+2026-01-18 16:11:06,985 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: table info has no column named username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 56, in login
+    session.commit()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table info has no column named username
+[SQL: INSERT INTO info (username, password, hash) VALUES (?, ?, ?)]
+[parameters: ('ghfkghk', 'kkkkk', '$2b$12$vhLzj2ZZFqnBefi8SXO/VOMF.1MguPHY3ZoTGaCQwIxw16Tcg8WzO')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-18 16:11:06,992 - 192.168.1.14 - - [18/Jan/2026 16:11:06] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 16:11:31,513 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 16:11:31,513 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:11:32,268 - 192.168.1.14 - - [18/Jan/2026 16:11:32] "GET / HTTP/1.1" 200 -
+2026-01-18 16:11:35,967 - Exception on /login [POST]
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: table info has no column named username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\Flask\phishing.py", line 52, in login
+    session.commit()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table info has no column named username
+[SQL: INSERT INTO info (username, password, hash) VALUES (?, ?, ?)]
+[parameters: ('zdsfgb', 'sggg', None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-18 16:11:35,979 - 192.168.1.14 - - [18/Jan/2026 16:11:35] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-01-18 16:11:52,087 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 16:11:52,087 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:11:53,992 - 192.168.1.14 - - [18/Jan/2026 16:11:53] "GET / HTTP/1.1" 200 -
+2026-01-18 16:11:56,957 - 192.168.1.14 - - [18/Jan/2026 16:11:56] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 16:11:56,965 - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-18 16:11:57,369 - LOGIN ATTEMPT - IP: 192.168.1.14, Username: , Password: , Hashed_Username: $2b$12$LljiW4SORot4iy2OtO4J9O1KhmEqlefC.xZLm0.LrCM2JFutlKpn6, Hashed_Password: $2b$12$p/P4GqzsoJyQyxMXfM6NQ.41aza9PX15MrotnN876xDfxPpc14r2a, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 16:11:56
+2026-01-18 16:11:57,369 - 192.168.1.14 - - [18/Jan/2026 16:11:57] "[32mGET /login HTTP/1.1[0m" 302 -
+2026-01-18 16:11:57,372 - 192.168.1.14 - - [18/Jan/2026 16:11:57] "GET / HTTP/1.1" 200 -
+2026-01-18 16:13:28,207 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.14:5001
+2026-01-18 16:13:28,207 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:13:29,009 - 127.0.0.1 - - [18/Jan/2026 16:13:29] "GET / HTTP/1.1" 200 -
+2026-01-18 16:14:53,809 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.14:8080
+2026-01-18 16:14:53,809 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:16:48,666 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.14:5000
+2026-01-18 16:16:48,666 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:26:45,924 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.14:5000
+2026-01-18 16:26:45,924 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:26:46,853 - 192.168.1.14 - - [18/Jan/2026 16:26:46] "GET / HTTP/1.1" 200 -
+2026-01-18 16:26:46,895 - 192.168.1.14 - - [18/Jan/2026 16:26:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-18 16:26:58,534 - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-18 16:26:58,983 - 192.168.1.14 - - [18/Jan/2026 16:26:58] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 16:26:59,373 - LOGIN ATTEMPT - IP: 192.168.1.14, Username: , Password: , Hashed_Username: $2b$12$gDQQs8RzrJG9Yv9AF.r6aOS1WKWsWO56MPo43HbQYOShzzFkdmVoi, Hashed_Password: $2b$12$cUa3mbufyWqanK25g/WHR.PfgttEazYXuTJkTxFc68eONF/PB50Aq, User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 16:26:59
+2026-01-18 16:26:59,373 - 192.168.1.14 - - [18/Jan/2026 16:26:59] "[32mGET /login HTTP/1.1[0m" 302 -
+2026-01-18 16:26:59,376 - 192.168.1.14 - - [18/Jan/2026 16:26:59] "GET / HTTP/1.1" 200 -
+2026-01-18 16:28:00,961 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.14:5000
+2026-01-18 16:28:00,961 - [33mPress CTRL+C to quit[0m
+2026-01-18 16:28:02,640 - 127.0.0.1 - - [18/Jan/2026 16:28:02] "GET / HTTP/1.1" 200 -
+2026-01-18 16:28:07,567 - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Alll\PycharmProjects\PythonProject\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-18 16:28:08,016 - 127.0.0.1 - - [18/Jan/2026 16:28:08] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-01-18 16:28:08,406 - LOGIN ATTEMPT - IP: 127.0.0.1, Username: , Password: , User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb..., Time: 2026-01-18 16:28:08
+2026-01-18 16:28:08,406 - 127.0.0.1 - - [18/Jan/2026 16:28:08] "[32mGET /login HTTP/1.1[0m" 302 -
+2026-01-18 16:28:08,409 - 127.0.0.1 - - [18/Jan/2026 16:28:08] "GET / HTTP/1.1" 200 -
